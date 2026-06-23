@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Miami Beach Super Plumber</title>
+    <meta name="description" content="Learn about Miami Beach Super Plumber - Trusted local plumbing experts serving Miami Beach and Miami-Dade since 2004.">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- Navigation bar -->
+<header id="header">
+    <nav class="nav-container">
+        
+        <a href="index.html" class="logo">
+            <img src="assets/images/Super_Plumber1.png" 
+                 alt="Miami Beach Super Plumber Logo">
+        </a>
+
+        <div class="desktop-menu" id="desktop-menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="reviews.html">Reviews</a>
+        </div>
+
+        <div class="desktop-ctas">
+            <a href="contact.html" class="outline-button">Contact</a>
+            <a href="tel:3057967752" class="cta-button">
+                <i class="fas fa-phone"></i>
+                Call Now
+            </a>
+        </div>
+
+        <button id="mobile-menu-button" class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <div id="mobile-menu" class="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+        <a href="tel:3057967752" class="cta-button mobile-cta">
+            <i class="fas fa-phone"></i> Call Now
+        </a>
+    </div>
+</header>
+
+<!-- ==================== ABOUT HERO ==================== -->
+<section class="about-hero">
+    <div class="hero-content">
+        <h1 data-aos="fade-up">About Miami Beach Super Plumber</h1>
+        <p data-aos="fade-up" data-aos-delay="200">Trusted Plumbing Experts Since 2004</p>
+    </div>
+</section>
+
+<section class="story-section">
+    <div class="section-container">
+        <div class="story-grid">
+            <div class="story-text" data-aos="fade-right">
+                <h2>Our Story</h2>
+                <p>
+                    Founded in 2004, Miami Beach Super Plumber started with a simple mission: 
+                    to provide honest, high-quality plumbing services with fast response times.
+                </p>
+                <p>
+                    Over the past two decades, we've grown from a small local team into one of 
+                    Miami Beach's most trusted plumbing companies, serving thousands of residential 
+                    and commercial customers across Miami-Dade County.
+                </p>
+                <p>
+                    We pride ourselves on professional workmanship, transparent pricing, and treating 
+                    every customer like family, whether it's a small leak repair or a large commercial project.
+                </p>
+                
+                <div class="story-highlights">
+                    <div><strong>20+</strong> Years Experience</div>
+                    <div><strong>5000+</strong> Happy Customers</div>
+                    <div><strong>24/7</strong> Emergency Service</div>
+                </div>
+            </div>
+
+            <div class="story-image" data-aos="fade-left">
+                <img src="assets/images/testimonial_img.webp" 
+                        alt="Miami Beach Super Plumber Team">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== OUR VALUES ==================== -->
+<section class="values-section">
+    <div class="section-container">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Our Core Values</h2>
+        </div>
+        <div class="values-grid">
+            <div class="value-card" data-aos="fade-up" data-aos-delay="100">
+                <i class="fas fa-handshake"></i>
+                <h3>Honesty</h3>
+                <p>Transparent pricing and no hidden fees — ever.</p>
+            </div>
+            <div class="value-card" data-aos="fade-up" data-aos-delay="200">
+                <i class="fas fa-clock"></i>
+                <h3>Reliability</h3>
+                <p>Showing up on time and getting the job done right.</p>
+            </div>
+            <div class="value-card" data-aos="fade-up" data-aos-delay="300">
+                <i class="fas fa-user-shield"></i>
+                <h3>Professionalism</h3>
+                <p>Courteous, clean, and fully licensed technicians.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="final-cta-small">
+    <a href="tel:3057967752" class="cta-button">
+        Call Us Today: (305) 796-7752
+    </a>
+</div>
+<!-- Scripts -->
+<script>
+    fetch('components/footer.html')
+        .then(response => response.text())
+        .then(data => {
+            document.body.insertAdjacentHTML('beforeend', data);
+        });
+</script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
